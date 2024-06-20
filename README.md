@@ -1,15 +1,5 @@
 # Türkiye Dental - Dental Tourism Website
 
-A modern dental tourism website for Turkey, built with Next.js 14, TypeScript, and Tailwind CSS.
-
-## 🚀 Features
-
-- **Modern Stack**: Built with Next.js 14 App Router, TypeScript, and Tailwind CSS
-- **Responsive Design**: Fully responsive layout that works on all devices
-- **SEO Optimized**: Proper meta tags and structure for search engines
-- **Performance**: Optimized for fast loading and great user experience
-- **Comprehensive Content**: Services, treatments, testimonials, and contact forms
-
 ## 📋 Project Structure
 
 ```
@@ -163,7 +153,3 @@ This project is private and proprietary.
 ## 🤝 Support
 
 For questions or support, contact: info@turkiyedental.com
-
----
-
-**Note**: This is a demonstration project recreating the functionality of turkiyedental.com. All placeholder content should be replaced with actual clinic information and images before production use.
